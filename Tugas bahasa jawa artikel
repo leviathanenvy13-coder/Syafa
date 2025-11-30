@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artikel Kebersihan Lingkungan</title>
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #ffeaf4, #e8f0ff, #f6ffec);
+            padding: 40px;
+        }
+        .card {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffffcc;
+            backdrop-filter: blur(8px);
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            border: 2px solid #f7dfff;
+        }
+        h1 {
+            text-align: center;
+            color: #ad6ec8;
+            margin-bottom: 25px;
+        }
+        p {
+            font-size: 17px;
+            color: #555;
+            line-height: 1.7;
+            text-align: justify;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Pentingé Njaga Kebersihan Lingkungan</h1>
+        <p>Kebersihan lingkungan iku bagean penting saka urip saben dina. Lingkungan sing resik ora mung nggawe awak luwih nyaman, nanging uga ngurangi risiko penyakit lan njaga kaendahan sekitar.</p>
+
+        <p>Salah siji cara prasaja kanggo njaga kebersihan yaiku mbuwang sampah ing panggonané. Akèh wong isih sembrono mbuwang sampah sembarangan sing pungkasane nggawe saluran got mampet lan marakake banjir nalika udan deres.</p>
+
+        <p>Saliyane kuwi, gotong royong uga dadi kegiatan penting kanggo njaga kebersihan bareng-bareng. Kegiatan iki ora mung migunani kanggo ngresiki lingkungan, nanging uga nguwatake rasa kekancan antar warga.</p>
+
+        <p>Kesimpulane, njaga kebersihan lingkungan dudu tugas siji wong wae, nanging tanggung jawab bebarengan. Tumindak cilik nanging konsisten bisa nggawe lingkungan luwih resik lan sehat.</p>
+
+        <div class="footer">© Artikel Sekolah - Desain Pastel Aesthetic</div>
+    </div>
+</body>
+</html>
